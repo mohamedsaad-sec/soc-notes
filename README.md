@@ -1,2 +1,3 @@
 # soc-notes
-My SOC learning notes - Linux, Networking and Kali 
+Aspiring SOC Analyst learning by doing.
+Notes on Linux, Networking, Kali and SIEM 
